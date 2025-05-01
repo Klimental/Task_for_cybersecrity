@@ -61,9 +61,9 @@ def generate(variant, identifier):
     
     return password, explanation_text
 
-# Example usage:
-identifier = "myUsername"
-variant = 1  # Change to the variant you want
+
+identifier = "myUsername" 
+variant = 1  # Варіант
 password, explanation = generate(variant, identifier)
 print("Generated Password:", password)
 print("Explanation:", explanation)
